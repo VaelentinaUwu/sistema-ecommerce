@@ -1,0 +1,23 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    margin:0;
+}
+
+header{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.productos{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.producto{
+    background:white;
+    padding:20px;
+    border-radius:10px;
